@@ -1,23 +1,23 @@
-2026-11-28 05:57:07 Started replace_files.
-2026-11-28 05:57:07 Clearing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
-2026-11-28 05:57:10 Processing.
-2026-11-28 05:57:10 Loading species.
-2026-11-28 05:57:15 Loading notifications from shape files.
-2026-11-28 05:57:15 Loading observations.
-2026-11-28 05:57:30 Adding observations to notifications.
-2026-11-28 05:57:48 Freeing memory.
-2026-11-28 05:57:48 Loading observation Excel dictionaries.
-2026-11-28 05:57:49 Adding owners.
-2026-11-28 05:58:06 Processing logging notifications.
-2026-11-28 05:58:06 Generating observation maps.
-2026-11-28 06:10:00 Generating knärot maps.
-2026-11-28 06:10:17 Generating complaints.
-2026-11-28 06:10:32 Generating complaint letters.
-2026-11-28 06:10:47 Generating requests.
-2026-11-28 06:11:03 Generating request letters.
-2026-11-28 06:11:32 Saving notification information to Excel.
-2026-11-28 06:11:32 Saving list of notifications to json.
-2026-11-28 06:11:32 Copying species text document.
-2026-11-28 06:11:32 Saving observations to Excel.
-2026-11-28 06:11:48 Pushing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
-2026-11-28 06:11:48 Pushing 1 repos.
+2026-11-29 05:58:07 Started replace_files.
+2026-11-29 05:58:07 Clearing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
+2026-11-29 05:58:10 Processing.
+2026-11-29 05:58:10 Loading species.
+2026-11-29 05:58:15 Loading notifications from shape files.
+2026-11-29 05:58:15 Loading observations.
+2026-11-29 05:58:30 Adding observations to notifications.
+2026-11-29 05:58:48 Freeing memory.
+2026-11-29 05:58:48 Loading observation Excel dictionaries.
+2026-11-29 05:58:49 Adding owners.
+2026-11-29 05:59:06 Processing logging notifications.
+2026-11-29 05:59:06 Generating observation maps.
+2026-11-29 06:11:03 Generating knärot maps.
+2026-11-29 06:11:19 Generating complaints.
+2026-11-29 06:11:35 Generating complaint letters.
+2026-11-29 06:11:50 Generating requests.
+2026-11-29 06:12:06 Generating request letters.
+2026-11-29 06:12:35 Saving notification information to Excel.
+2026-11-29 06:12:35 Saving list of notifications to json.
+2026-11-29 06:12:35 Copying species text document.
+2026-11-29 06:12:35 Saving observations to Excel.
+2026-11-29 06:12:52 Pushing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
+2026-11-29 06:12:52 Pushing 1 repos.
