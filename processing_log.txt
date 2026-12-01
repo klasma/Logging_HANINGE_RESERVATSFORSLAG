@@ -1,23 +1,25 @@
-2026-11-30 06:13:07 Started replace_files.
-2026-11-30 06:13:07 Clearing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
-2026-11-30 06:13:10 Processing.
-2026-11-30 06:13:10 Loading species.
-2026-11-30 06:13:15 Loading notifications from shape files.
-2026-11-30 06:13:16 Loading observations.
-2026-11-30 06:13:31 Adding observations to notifications.
-2026-11-30 06:13:48 Freeing memory.
-2026-11-30 06:13:48 Loading observation Excel dictionaries.
-2026-11-30 06:13:50 Adding owners.
-2026-11-30 06:14:06 Processing logging notifications.
-2026-11-30 06:14:06 Generating observation maps.
-2026-11-30 06:26:14 Generating knärot maps.
-2026-11-30 06:26:30 Generating complaints.
-2026-11-30 06:26:46 Generating complaint letters.
-2026-11-30 06:27:01 Generating requests.
-2026-11-30 06:27:17 Generating request letters.
-2026-11-30 06:27:46 Saving notification information to Excel.
-2026-11-30 06:27:46 Saving list of notifications to json.
-2026-11-30 06:27:46 Copying species text document.
-2026-11-30 06:27:46 Saving observations to Excel.
-2026-11-30 06:28:02 Pushing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
-2026-11-30 06:28:02 Pushing 1 repos.
+2026-12-01 08:05:07 Started replace_files.
+2026-12-01 08:05:07 Clearing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
+2026-12-01 08:05:10 Processing.
+2026-12-01 08:05:10 Loading species.
+2026-12-01 08:05:15 Loading notifications from shape files.
+2026-12-01 08:05:15 Loading observations.
+2026-12-01 08:05:30 Adding observations to notifications.
+2026-12-01 08:05:47 Freeing memory.
+2026-12-01 08:05:47 Loading observation Excel dictionaries.
+2026-12-01 08:05:49 Adding owners.
+2026-12-01 08:06:06 Processing logging notifications.
+2026-12-01 08:06:06 Downloading land owned by Haninge kommun.
+2026-12-01 08:06:17 Generating observation maps.
+2026-12-01 08:18:25 Generating knärot maps.
+2026-12-01 08:18:42 Generating maps of land owned by Haninge kommun.
+2026-12-01 08:18:58 Generating complaints.
+2026-12-01 08:19:13 Generating complaint letters.
+2026-12-01 08:19:27 Generating requests.
+2026-12-01 08:19:43 Generating request letters.
+2026-12-01 08:20:12 Saving notification information to Excel.
+2026-12-01 08:20:12 Saving list of notifications to json.
+2026-12-01 08:20:12 Copying species text document.
+2026-12-01 08:20:12 Saving observations to Excel.
+2026-12-01 08:20:28 Pushing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
+2026-12-01 08:20:28 Pushing 1 repos.
