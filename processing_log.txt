@@ -1,25 +1,25 @@
-2026-12-04 05:57:07 Started replace_files.
-2026-12-04 05:57:07 Clearing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
-2026-12-04 05:57:10 Processing.
-2026-12-04 05:57:10 Loading species.
-2026-12-04 05:57:15 Loading notifications from shape files.
-2026-12-04 05:57:16 Loading observations.
-2026-12-04 05:57:30 Adding observations to notifications.
-2026-12-04 05:57:48 Freeing memory.
-2026-12-04 05:57:48 Loading observation Excel dictionaries.
-2026-12-04 05:57:50 Adding owners.
-2026-12-04 05:58:07 Processing logging notifications.
-2026-12-04 05:58:07 Downloading land owned by Haninge kommun.
-2026-12-04 05:58:19 Generating observation maps.
-2026-12-04 06:10:28 Generating knärot maps.
-2026-12-04 06:10:45 Generating maps of land owned by Haninge kommun.
-2026-12-04 06:11:01 Generating complaints.
-2026-12-04 06:11:16 Generating complaint letters.
-2026-12-04 06:11:31 Generating requests.
-2026-12-04 06:11:47 Generating request letters.
-2026-12-04 06:12:16 Saving notification information to Excel.
-2026-12-04 06:12:16 Saving list of notifications to json.
-2026-12-04 06:12:16 Copying species text document.
-2026-12-04 06:12:16 Saving observations to Excel.
-2026-12-04 06:12:32 Pushing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
-2026-12-04 06:12:32 Pushing 1 repos.
+2026-12-05 05:53:07 Started replace_files.
+2026-12-05 05:53:07 Clearing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
+2026-12-05 05:53:11 Processing.
+2026-12-05 05:53:11 Loading species.
+2026-12-05 05:53:15 Loading notifications from shape files.
+2026-12-05 05:53:16 Loading observations.
+2026-12-05 05:53:31 Adding observations to notifications.
+2026-12-05 05:53:48 Freeing memory.
+2026-12-05 05:53:48 Loading observation Excel dictionaries.
+2026-12-05 05:53:50 Adding owners.
+2026-12-05 05:54:07 Processing logging notifications.
+2026-12-05 05:54:07 Downloading land owned by Haninge kommun.
+2026-12-05 05:54:18 Generating observation maps.
+2026-12-05 06:07:00 Generating knärot maps.
+2026-12-05 06:07:17 Generating maps of land owned by Haninge kommun.
+2026-12-05 06:07:34 Generating complaints.
+2026-12-05 06:07:49 Generating complaint letters.
+2026-12-05 06:08:05 Generating requests.
+2026-12-05 06:08:20 Generating request letters.
+2026-12-05 06:08:50 Saving notification information to Excel.
+2026-12-05 06:08:50 Saving list of notifications to json.
+2026-12-05 06:08:50 Copying species text document.
+2026-12-05 06:08:50 Saving observations to Excel.
+2026-12-05 06:09:06 Pushing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
+2026-12-05 06:09:06 Pushing 1 repos.
