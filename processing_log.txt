@@ -1,20 +1,20 @@
-2026-12-31 05:36:06 Started job.
-2026-12-31 05:36:06 Clearing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
-2026-12-31 05:36:15 Loaded 23 notifications.
-2026-12-31 05:36:15 Loading species.
-2026-12-31 05:36:20 Loading observations.
-2026-12-31 05:36:36 Adding observations to notifications.
-2026-12-31 05:36:45 Loading observation Excel dictionaries.
-2026-12-31 05:36:57 Adding owners.
-2026-12-31 05:37:16 Running task 1 of 6 (PlotOutlinesSettings).
-2026-12-31 05:37:54 Running task 2 of 6 (PlotObservationsWithNumbersSettings).
-2026-12-31 05:37:54 Making files for 23 notifications.
-2026-12-31 06:01:32 Running task 3 of 6 (PlotBufferZonesSettings).
-2026-12-31 06:01:32 Making files for 12 notifications.
-2026-12-31 06:01:48 Running task 4 of 6 (OversightSettings).
-2026-12-31 06:01:48 Making files for 23 notifications.
-2026-12-31 06:02:03 Running task 5 of 6 (SpeciesListSettings).
-2026-12-31 06:02:03 Making files for 23 notifications.
-2026-12-31 06:02:17 Running task 6 of 6 (OverviewSettings).
-2026-12-31 06:02:17 Pushing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
-2026-12-31 06:02:17 Pushing 1 repos.
+2027-01-01 07:49:07 Started job.
+2027-01-01 07:49:07 Clearing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
+2027-01-01 07:49:13 Loaded 23 notifications.
+2027-01-01 07:49:13 Loading species.
+2027-01-01 07:49:18 Loading observations.
+2027-01-01 07:49:32 Adding observations to notifications.
+2027-01-01 07:49:41 Loading observation Excel dictionaries.
+2027-01-01 07:49:43 Adding owners.
+2027-01-01 07:49:59 Running task 1 of 6 (PlotOutlinesSettings).
+2027-01-01 07:50:32 Running task 2 of 6 (PlotObservationsWithNumbersSettings).
+2027-01-01 07:50:32 Making files for 23 notifications.
+2027-01-01 08:12:57 Running task 3 of 6 (PlotBufferZonesSettings).
+2027-01-01 08:12:57 Making files for 12 notifications.
+2027-01-01 08:13:12 Running task 4 of 6 (OversightSettings).
+2027-01-01 08:13:12 Making files for 23 notifications.
+2027-01-01 08:13:26 Running task 5 of 6 (SpeciesListSettings).
+2027-01-01 08:13:26 Making files for 23 notifications.
+2027-01-01 08:13:40 Running task 6 of 6 (OverviewSettings).
+2027-01-01 08:13:40 Pushing repo C:\git\Logging_HANINGE_RESERVATSFORSLAG.
+2027-01-01 08:13:40 Pushing 1 repos.
